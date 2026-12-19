@@ -39,8 +39,8 @@
     }
   ],
   "description": "Neverland",
-  "scope": "/",
-  "start_url": "./index.html",
+  "scope": "/coc/",
+  "start_url": "/coc/index.html",
   "background_color": "#3367d6",
   "display": "standalone",
   "theme_color": "#3367d6"
