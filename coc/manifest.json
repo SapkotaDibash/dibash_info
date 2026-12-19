@@ -38,7 +38,7 @@
       "sizes": "512x512"
     }
   ],
-  "description": "Account Management Software--Beta Version",
+  "description": "Neverland",
   "scope": "/",
   "start_url": "./index.html",
   "background_color": "#3367d6",
